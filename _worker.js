@@ -3315,7 +3315,6 @@ const LEGACY_REDIRECTS = Object.freeze({
   "/bariatrik-cerrahi-nedir": "/blog/obezite-cerrahisi-rehberi",
   "/bariatrik-cerrahi-hakkinda": "/blog/obezite-cerrahisi-rehberi",
   "/bariatrik-cerrahi-sonrasi-diyet-esaslari": "/blog/tup-mide-ameliyati-sonrasi-beslenme-nasil-olmali",
-  "/blog/robotik-tup-mide-ameliyati-nedir",
   "/bariatrik-cerrahi-ve-sonrasi-egzersiz-ve-fitness": "/blog/obezite-cerrahisi-sonrasi-spor-ve-hareket",
   "/bariatrik-cerrahi-oncesi-ve-sonrasi-psikolojik-degerlendirme": "/blog/obezite-cerrahisi-rehberi",
   "/obezite-nedir-nasil-mucadele-edilir": "/blog/obezite-cerrahisi-rehberi",
